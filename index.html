@@ -612,6 +612,7 @@
       margin-top:14px;
       position:relative;
       overflow:hidden;
+      grid-column: 1 / -1;
       border: 1px solid rgba(255,255,255,.72);
       background:
         radial-gradient(560px 220px at 8% 0%, rgba(47,107,63,.12), transparent 65%),
@@ -644,10 +645,10 @@
       white-space: nowrap;
     }
     .layout-grid{
-      margin-top: 12px;
+      margin-top: 14px;
       display:grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap:12px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap:16px;
     }
     .layout-item{
       border-radius: 16px;
@@ -1358,8 +1359,8 @@
               <div>
               
 
-                <h1 data-i18n="hero_h1">Le calme du bocage, <br>à deux pas des grands souvenirs.</h1>
-                <p data-i18n="hero_intro">Bienvenue à <b>La Petite Barre</b>, à Pouzauges, au cœur de la Vendée. Un <b>gîte à Pouzauges</b> (Vendée), chaleureux et moderne, pour se ressourcer… et profiter du <b>Puy du Fou</b> et des plus belles escapades vendéennes.</p>
+                <h1 data-i18n="hero_h1">Le calme du bocage, <br>à deux pas du Puy du Fou</h1>
+                <p data-i18n="hero_intro">Bienvenue à <b>La Petite Barre</b>, à Pouzauges, au coeur de la Vendée. Un gîte chaleureux et moderne, pour se ressourcer, profiter du <b>Puy du Fou</b> et des plus belles escapades vendéennes.</p>
 
                 <div class="hero-actions" role="group" aria-label="Actions principales">
                  <a class="btn primary" href="tel:+33623012286" aria-label="Appeler maintenant">
@@ -1397,13 +1398,7 @@
           <aside class="side" aria-label="Informations rapides">
             <div class="panel">
               <div class="pad">
-                <h2 data-i18n="panel_breathe_h2">Un séjour qui respire</h2>
-                <p>
-                  <span data-i18n="panel_breathe_p">Un esprit <b>campagnard</b>, une touche <b>moderne</b>, et l’essentiel pour se sentir bien :</span>
-                  <span data-i18n="panel_breathe_tail">douceur, simplicité, et proximité des sites incontournables.</span>
-                </p>
-
-                <div class="list" aria-label="Avantages">
+<div class="list" aria-label="Avantages">
                   <div class="item">
                     <div class="ic" aria-hidden="true">
                       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -1471,12 +1466,8 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <h2 data-i18n="gite_h2">Un gîte pensé pour les familles - 4 à 8 personnes -</h2>
-            <p>
-              <span data-i18n="gite_intro">Vous venez avec des enfants (ou un bébé) ? Ici, tout est fait pour que ce soit <b>simple</b> :</span>
-              on arrive, on pose les valises, et on profite.
-            </p>
-          </div>
+            <h2 data-i18n="gite_h2">Un gîte pour 4 à 8 personnes</h2>
+</div>
         </div>
 
         <div class="family-wrap">
@@ -1549,9 +1540,9 @@
                
 
                 <ul class="feature-list">
-                  <li data-i18n='feat_kitchen'><b>Cuisine & repas</b> : vaisselle complète, casseroles, plats, verres, couverts, et tout le nécessaire pour cuisiner au quotidien.</li>
-                  <li data-i18n='feat_kids'><b>Pour les enfants</b> : espace pour jouer, jeux et livres, ambiance calme et rassurante.</li>
-                  <li data-i18n='feat_baby'><b>Pour les bébés</b> : lit bébé, chaise haute, barrière et baignoire bébé.</li>
+                  <li data-i18n='feat_kitchen'><b>Cuisine & repas</b> : vaisselle complète et nécessaire pour cuisiner.</li>
+                  <li data-i18n='feat_kids'><b>Pour les enfants</b> : espace pour jouer, jeux et livres, lit bébé, chaise haute.</li>
+                  
                   <li data-i18n='feat_comfort'><b>Confort</b> : linge de lit et toilette fourni, wi-fi gratuite, rangements, chauffage.</li>
                   <li data-i18n='feat_appliances'><b>Électroménager</b> : lave-linge, lave-vaisselle, four, micro-ondes, sèche-cheveux.</li>
                 </ul>
@@ -1578,8 +1569,8 @@
           <div class="pad">
             <div class="layout-head">
               <div>
-                <h3 style="margin:0 0 4px; font-size:18px;" data-i18n="layout_h3">Agencement & couchages</h3>
-                <p class="layout-lead" data-i18n="layout_lead">Simple, lisible, et pratique pour une réservation en famille.</p>
+                <h3 style="margin:0 0 4px; font-size:18px;" data-i18n="layout_h3">Agencement &amp; couchages</h3>
+                <p class="layout-lead" data-i18n="layout_lead"></p>
               </div>
 
             </div>
@@ -1597,18 +1588,13 @@
                 <div class="layout-badge" data-i18n="layout_up_badge">étage</div>
 
                 <ul class="layout-points">
-                  <li data-i18n="layout_up_li1"><b>2 chambres</b></li>
-                  <li data-i18n="layout_up_li2"><b>Petit salon TV</b> sur la mezzanine</li>
-                  <li data-i18n="layout_up_li3"><b>Salle de douche + WC</b></li>
+                  <li data-i18n="layout_up_li1"><b>2 chambres</b> dotées chacune d’une literie confortable (largeur 160)</li>
+                  <li data-i18n="layout_up_li2"><b>Petit salon TV</b> sur la mezzanine avec canapé convertible 2 places</li>
+                  <li data-i18n="layout_up_li3"><b>2 lits simples</b> en sous pente</li>
+                  <li data-i18n="layout_up_li4"><b>Salle de bain + WC</b></li>
                 </ul>
               </article>
-              <article class="layout-item" aria-label="Couchages complémentaires" data-i18n-attr="aria-label:layout_sleep_aria">
-                <div class="layout-badge" data-i18n="layout_sleep_badge">Couchages +</div>
-                <ul class="layout-points">
-                  <li data-i18n="layout_sleep_li1"><b>2 lits simples</b> sur la mezzanine</li>
-                  <li data-i18n="layout_sleep_li2"><b>Canapé convertible</b> dans le petit salon d’étage</li>
-                </ul>
-              </article>
+              
             </div>
           </div>
         </div>
@@ -1975,8 +1961,8 @@
       call_to_book: "Appeler pour réserver",
       reserve_online: "Réserver en ligne",
       reserve_online_aria: "Réserver en ligne",
-      hero_h1: "Le calme du bocage, <br/>à deux pas des grands souvenirs.",
-      hero_p: "Un <b>gîte à Pouzauges</b> (Vendée), chaleureux et moderne, pour se ressourcer… et profiter du <b>Puy du Fou</b> et des plus belles escapades vendéennes.",
+      hero_h1: "Le calme du bocage, <br/>à deux pas du Puy du Fou.",
+      hero_p: "Un gîte chaleureux et moderne, pour se ressourcer, profiter du <b>Puy du Fou</b> et des plus belles escapades vendéennes.",
       see_route: "Voir l’itinéraire",
       ideas: "Idées de sorties",
       stat_puy: "du Puy du Fou",
@@ -1984,26 +1970,26 @@
       stat_phone_l: "réservation simple & directe",
       stat_bocage_k: "Bocage",
       stat_bocage_l: "nature · balades · douceur",
-      panel_breathe_h2: "Un séjour qui respire",
-      panel_breathe_p: "Un esprit <b>campagnard</b>, une touche <b>moderne</b>, et l’essentiel pour se sentir bien :",
-      panel_breathe_tail: "douceur, simplicité, et proximité des sites incontournables.",
+      panel_breathe_h2: "",
+      panel_breathe_p: "",
+      panel_breathe_tail: "",
       item_phone_t: "Réservation par téléphone",
       item_phone_d: "Simple : un appel, des réponses claires, et on valide ensemble votre séjour.",
       brief_h2: "En bref",
-      gite_h2: "Un gîte pensé pour les familles - 4 à 8 personnes -",
-      gite_intro: "Vous venez avec des enfants (ou un bébé) ? Ici, tout est fait pour que ce soit <b>simple</b> :",
+      gite_h2: "Un gîte pour 4 à 8 personnes",
+      gite_intro: "",
       gallery_h3: "Galerie du gîte",
       gallery_p: "Pièce de vie, cuisine équipée, chambres et extérieur — l’essentiel en un coup d’œil.",
       onsite_h3: "Tout est prévu sur place",
       onsite_p: "L’objectif : vous éviter les “on a oublié…” et rendre le séjour confortable pour toute la tribu.",
-      feat_kitchen: "<b>Cuisine & repas</b> : vaisselle complète, casseroles, plats, verres, couverts, et tout le nécessaire pour cuisiner au quotidien.",
-      feat_kids: "<b>Pour les enfants</b> : espace pour jouer, jeux et livres, ambiance calme et rassurante.",
-      feat_baby: "<b>Pour les bébés</b> : lit bébé, chaise haute, barrière et baignoire bébé.",
+      feat_kitchen: "<b>Cuisine & repas</b> : vaisselle complète et nécessaire pour cuisiner.",
+      feat_kids: "<b>Pour les enfants</b> : espace pour jouer, jeux et livres, lit bébé, chaise haute.",
+      feat_baby: "",
       feat_comfort: "<b>Confort</b> : linge de lit et de toilette fourni, wi-fi gratuite, rangements, chauffage.",
       feat_appliances: "<b>Électroménager</b> : lave-linge, lave-vaisselle, four, micro-ondes, sèche-cheveux.",
       layout_panel_aria: "Agencement et couchages",
       layout_h3: "Agencement & couchages",
-      layout_lead: "Simple, lisible, et pratique pour une réservation en famille.",
+      layout_lead: "",
       layout_tag: "Organisation claire",
       layout_ground_aria: "Rez-de-chaussée",
       layout_ground_badge: "rez-de-chaussée",
@@ -2014,14 +2000,15 @@
       layout_up_aria: "Étage",
       layout_up_badge: "étage",
       layout_up_k: "Étage",
-      layout_up_li1: "<b>2 chambres</b>",
-      layout_up_li2: "<b>Petit salon TV</b> sur la mezzanine",
-      layout_up_li3: "<b>Salle de bain + WC</b>",
-      layout_sleep_aria: "Couchages complémentaires",
-      layout_sleep_badge: "Couchages +",
-      layout_sleep_k: "Couchages +",
-      layout_sleep_li1: "<b>2 lits simples</b> sur la mezzanine",
-      layout_sleep_li2: "<b>Canapé convertible</b> dans le petit salon d’étage",
+      layout_up_li1: "<b>2 chambres</b> dotées chacune d’une literie confortable (largeur 160)",
+      layout_up_li2: "<b>Petit salon TV</b> sur la mezzanine avec canapé convertible 2 places",
+      layout_up_li3: "<b>2 lits simples</b> en sous pente",
+      layout_up_li4: "<b>Salle de bain + WC</b>",
+      layout_sleep_aria: "",
+      layout_sleep_badge: "",
+      layout_sleep_k: "",
+      layout_sleep_li1: "",
+      layout_sleep_li2: "",
       pricing_panel_aria: "Tarifs et disponibilité",
       pricing_h3: "Tarifs & disponibilité",
       pricing_low_title: "Basse saison <span class='season-meta'>(fermé de novembre à fin mars)</span>",
@@ -2097,7 +2084,7 @@
       prev_photo: "Photo précédente",
       next_photo: "Photo suivante",
       call_aria: "Appeler pour réserver",
-      hero_intro: "Bienvenue à <b>La Petite Barre</b>, à Pouzauges, au cœur de la Vendée. Un <b>gîte à Pouzauges</b> (Vendée), chaleureux et moderne, pour se ressourcer… et profiter du <b>Puy du Fou</b> et des plus belles escapades vendéennes.",
+      hero_intro: "Bienvenue à <b>La Petite Barre</b>, à Pouzauges, au coeur de la Vendée. Un gîte chaleureux et moderne, pour se ressourcer, profiter du <b>Puy du Fou</b> et des plus belles escapades vendéennes.",
       fam_chip_arrival: "<b>✔</b> Arrivée simple",
       fam_chip_kitchen: "<b>✔</b> Cuisine équipée",
       fam_chip_kids: "<b>✔</b> Enfants & bébés",
@@ -2114,8 +2101,8 @@
       call_to_book: "Call to book",
       reserve_online: "Book online",
       reserve_online_aria: "Book online",
-      hero_h1: "Peaceful countryside, <br/>close to unforgettable memories.",
-      hero_p: "A warm, modern <b>holiday cottage in Pouzauges</b> (Vendée) — perfect to unwind and enjoy the <b>Puy du Fou</b> and the best of the region.",
+      hero_h1: "The peace of the countryside, <br/>just a stone’s throw from Le Puy du Fou.",
+      hero_p: "A warm and modern holiday cottage, ideal for relaxing and enjoying the <b>Puy du Fou</b> and the best getaways in Vendée.",
       see_route: "Get directions",
       ideas: "Things to do",
       stat_puy: "to Puy du Fou",
@@ -2129,19 +2116,19 @@
       item_phone_t: "Phone booking",
       item_phone_d: "Easy: one call, clear answers, and we confirm your stay together.",
       brief_h2: "At a glance",
-      gite_h2: "A family-friendly cottage - 4 to 8 guests -",
-      gite_intro: "Travelling with children (or a baby)? Everything is designed to keep it <b>simple</b>:",
+      gite_h2: "A cottage for 4 to 8 guests",
+      gite_intro: "",
       gallery_h3: "Photo gallery",
       gallery_p: "Living area, fully equipped kitchen, bedrooms and outdoors — the essentials at a glance.",
       onsite_h3: "Everything you need on site",
       onsite_p: "The goal: avoid the “we forgot…” and keep the stay comfortable for the whole family.",
-      feat_kitchen: "<b>Kitchen & meals</b>: complete tableware, pans, dishes, glasses, cutlery — everything for everyday cooking.",
-      feat_kids: "<b>For kids</b>: play space, games and books, a calm and reassuring atmosphere.",
-      feat_baby: "<b>For babies</b>: baby cot, high chair, safety gate and baby bathtub.",
+      feat_kitchen: "<b>Kitchen & meals</b>: complete tableware and everything needed for cooking.",
+      feat_kids: "<b>For children</b>: play area, games and books, baby cot, high chair.",
+      feat_baby: "",
       feat_comfort: "<b>Comfort</b>: bed linen and towels provided, free Wi-Fi, storage and heating.",
       feat_appliances: "<b>Appliances</b>: washing machine, dishwasher, oven, microwave, hair dryer.",
-      layout_panel_aria: "Layout and sleeping arrangements",
-      layout_h3: "Layout & sleeping",
+      layout_panel_aria: "Layout & sleeping arrangements",
+      layout_h3: "Layout & sleeping arrangements",
       layout_lead: "Clear and practical overview for family booking.",
       layout_tag: "Easy layout",
       layout_ground_aria: "Ground floor",
@@ -2153,14 +2140,15 @@
       layout_up_aria: "Upstairs",
       layout_up_badge: "Level 2",
       layout_up_k: "Upstairs",
-      layout_up_li1: "<b>2 bedrooms</b>",
-      layout_up_li2: "<b>Small TV lounge</b> on the mezzanine",
-      layout_up_li3: "<b>Bathroom + WC</b>",
-      layout_sleep_aria: "Additional sleeping",
-      layout_sleep_badge: "Extra beds",
-      layout_sleep_k: "Extra sleeping",
-      layout_sleep_li1: "<b>2 single beds</b> on the mezzanine",
-      layout_sleep_li2: "<b>Sofa bed</b> in the upstairs lounge",
+      layout_up_li1: "<b>2 bedrooms</b>, each with a comfortable 160 cm wide bed",
+      layout_up_li2: "<b>Small TV lounge</b> on the mezzanine with a 2-person sofa bed",
+      layout_up_li3: "<b>2 single beds</b> under the eaves",
+      layout_up_li4: "<b>Bathroom + WC</b>",
+      layout_sleep_aria: "",
+      layout_sleep_badge: "",
+      layout_sleep_k: "",
+      layout_sleep_li1: "",
+      layout_sleep_li2: "",
       pricing_panel_aria: "Rates and availability",
       pricing_h3: "Rates & availability",
       pricing_low_title: "Low season <span class='season-meta'>(closed from November to end of March)</span>",
@@ -2235,7 +2223,7 @@
       prev_photo: "Previous photo",
       next_photo: "Next photo",
       call_aria: "Call to book",
-      hero_intro: "Welcome to <b>La Petite Barre</b>, in Pouzauges, in the heart of Vendée. A warm, modern <b>holiday cottage in Pouzauges</b> (Vendée) — perfect to unwind and enjoy the <b>Puy du Fou</b> and the best local getaways.",
+      hero_intro: "Welcome to <b>La Petite Barre</b>, in Pouzauges, in the heart of Vendée. A warm and modern holiday cottage, ideal for relaxing and enjoying the <b>Puy du Fou</b> and the best getaways in Vendée.",
       fam_chip_arrival: "<b>✔</b> Easy arrival",
       fam_chip_kitchen: "<b>✔</b> Fully equipped kitchen",
       fam_chip_kids: "<b>✔</b> Kids & babies",
@@ -2252,7 +2240,7 @@
       call_to_book: "Anrufen & buchen",
       reserve_online: "Online buchen",
       reserve_online_aria: "Online buchen",
-      hero_h1: "Ruhe auf dem Land, <br/>ganz nah an unvergesslichen Momenten.",
+      hero_h1: "Die Ruhe des Bocage, <br/>nur einen Steinwurf vom Puy du Fou entfernt.",
       hero_p: "Ein warmes, modernes <b>Ferienhaus in Pouzauges</b> (Vendée) — ideal zum Abschalten und um den <b>Puy du Fou</b> und die schönsten Ausflüge der Region zu genießen.",
       see_route: "Route ansehen",
       ideas: "Ausflugsideen",
@@ -2263,22 +2251,22 @@
       stat_bocage_l: "Natur · Spaziergänge · Ruhe",
       panel_breathe_h2: "Durchatmen",
       panel_breathe_p: "Ein <b>ländlich-schicker</b> Stil, ein <b>moderner</b> Touch und alles, was man braucht, um sich wohlzufühlen:",
-      panel_breathe_tail: "Sanftheit, Einfachheit und die Nähe zu den wichtigsten Ausflugszielen.",
+      panel_breathe_tail: "",
       item_phone_t: "Telefonische Buchung",
       item_phone_d: "Ganz einfach: ein Anruf, klare Antworten, und wir bestätigen den Aufenthalt gemeinsam.",
       brief_h2: "Auf einen Blick",
-      gite_h2: "Ein Ferienhaus für Familien - 4 bis 8 Personen -",
-      gite_intro: "Mit Kindern (oder Baby) unterwegs? Hier ist alles darauf ausgelegt, dass es <b>einfach</b> ist:",
+      gite_h2: "Ein Ferienhaus für 4 bis 8 Personen",
+      gite_intro: "Ein warmes, praktisches und komfortables Ferienhaus für 4 bis 8 Personen.",
       gallery_h3: "Fotogalerie",
       gallery_p: "Wohnbereich, voll ausgestattete Küche, Schlafzimmer und Außenbereich — das Wichtigste auf einen Blick.",
       onsite_h3: "Alles ist vor Ort",
       onsite_p: "Ziel: das „Haben wir vergessen…“ vermeiden und den Aufenthalt für alle komfortabel machen.",
-      feat_kitchen: "<b>Küche & Essen</b>: vollständiges Geschirr, Töpfe, Auflaufformen, Gläser, Besteck — alles für den Alltag.",
-      feat_kids: "<b>Für Kinder</b>: Platz zum Spielen, Spiele und Bücher, ruhige und sichere Atmosphäre.",
-      feat_baby: "<b>Für Babys</b>: Babybett, Hochstuhl, Schutzgitter und Babybadewanne.",
+      feat_kitchen: "<b>Küche & Essen</b>: vollständiges Geschirr und alles, was man zum Kochen braucht.",
+      feat_kids: "<b>Für Kinder</b>: Spielecke, Spiele und Bücher, Babybett, Hochstuhl.",
+      feat_baby: "",
       feat_comfort: "<b>Komfort</b>: Bettwäsche und Handtücher inklusive, kostenloses WLAN, Stauraum und Heizung.",
       feat_appliances: "<b>Haushaltsgeräte</b>: Waschmaschine, Geschirrspüler, Backofen, Mikrowelle, Haartrockner.",
-      layout_panel_aria: "Aufteilung und Schlafplätze",
+      layout_panel_aria: "Aufteilung & Schlafplätze",
       layout_h3: "Aufteilung & Schlafplätze",
       layout_lead: "Klar und praktisch für eine Familienbuchung.",
       layout_tag: "Klare Struktur",
@@ -2291,14 +2279,15 @@
       layout_up_aria: "Obergeschoss",
       layout_up_badge: "Ebene 2",
       layout_up_k: "Obergeschoss",
-      layout_up_li1: "<b>2 Schlafzimmer</b>",
-      layout_up_li2: "<b>Kleiner TV-Salon</b> auf der Mezzanine",
-      layout_up_li3: "<b>Badezimmer + WC</b>",
-      layout_sleep_aria: "Zusätzliche Schlafplätze",
-      layout_sleep_badge: "Schlafplätze +",
-      layout_sleep_k: "Schlafplätze +",
-      layout_sleep_li1: "<b>2 Einzelbetten</b> auf der Mezzanine",
-      layout_sleep_li2: "<b>Schlafsofa</b> im kleinen Salon oben",
+      layout_up_li1: "<b>2 Schlafzimmer</b>, jeweils mit bequemen Betten in 160 cm Breite",
+      layout_up_li2: "<b>Kleiner TV-Salon</b> auf der Mezzanine mit ausziehbarem 2-Sitzer-Sofa",
+      layout_up_li3: "<b>2 Einzelbetten</b> unter der Dachschräge",
+      layout_up_li4: "<b>Badezimmer + WC</b>",
+      layout_sleep_aria: "",
+      layout_sleep_badge: "",
+      layout_sleep_k: "",
+      layout_sleep_li1: "",
+      layout_sleep_li2: "",
       pricing_panel_aria: "Preise und Verfügbarkeit",
       pricing_h3: "Preise & Verfügbarkeit",
       pricing_low_title: "Nebensaison <span class='season-meta'>(geschlossen von November bis Ende März)</span>",
@@ -2374,7 +2363,7 @@
       prev_photo: "Vorheriges Foto",
       next_photo: "Nächstes Foto",
       call_aria: "Anrufen & buchen",
-      hero_intro: "Willkommen in <b>La Petite Barre</b>, in Pouzauges, im Herzen der Vendée. Ein warmes, modernes <b>Ferienhaus in Pouzauges</b> — ideal zum Abschalten und um den <b>Puy du Fou</b> und die schönsten Ausflüge der Region zu genießen.",
+      hero_intro: "Willkommen in <b>La Petite Barre</b> in Pouzauges, im Herzen der Vendée. Ein warmes und modernes Ferienhaus, ideal zum Entspannen und um den <b>Puy du Fou</b> sowie die schönsten Ausflüge der Vendée zu genießen.",
       fam_chip_arrival: "<b>✔</b> Einfache Anreise",
       fam_chip_kitchen: "<b>✔</b> Voll ausgestattete Küche",
       fam_chip_kids: "<b>✔</b> Kinder & Babys",
@@ -2391,8 +2380,8 @@
       call_to_book: "Llamar para reservar",
       reserve_online: "Reservar en línea",
       reserve_online_aria: "Reservar en línea",
-      hero_h1: "Paz en el campo, <br/>cerca de recuerdos inolvidables.",
-      hero_p: "Una <b>casa rural en Pouzauges</b> (Vendée) cálida y moderna — perfecta para desconectar y disfrutar del <b>Puy du Fou</b> y de las mejores escapadas.",
+      hero_h1: "La calma del campo, <br/>a dos pasos de Le Puy du Fou.",
+      hero_p: "Una casa rural cálida y moderna para descansar y disfrutar del <b>Puy du Fou</b> y de las mejores escapadas de la Vendée.",
       see_route: "Cómo llegar",
       ideas: "Qué hacer",
       stat_puy: "al Puy du Fou",
@@ -2406,15 +2395,15 @@
       item_phone_t: "Reserva por teléfono",
       item_phone_d: "Fácil: una llamada, respuestas claras y confirmamos tu estancia.",
       brief_h2: "De un vistazo",
-      gite_h2: "Una casa pensada para familias - 4 a 8 personas -",
-      gite_intro: "¿Vienes con niños (o un bebé)? Aquí todo está pensado para que sea <b>simple</b>:",
+      gite_h2: "Una casa rural para 4 a 8 personas",
+      gite_intro: "Una casa rural cálida, práctica y cómoda para alojar de 4 a 8 personas.",
       gallery_h3: "Galería de fotos",
       gallery_p: "Salón, cocina equipada, dormitorios y exterior — lo esencial de un vistazo.",
       onsite_h3: "Todo está listo",
       onsite_p: "Objetivo: evitar los “se nos olvidó…” y hacer la estancia cómoda para toda la familia.",
-      feat_kitchen: "<b>Cocina y comidas</b>: vajilla completa, ollas, fuentes, vasos, cubiertos — todo para cocinar a diario.",
-      feat_kids: "<b>Para niños</b>: zona de juego, juegos y libros, ambiente tranquilo y acogedor.",
-      feat_baby: "<b>Para bebés</b>: cuna, trona, barrera de seguridad y bañera para bebé.",
+      feat_kitchen: "<b>Cocina y comidas</b>: vajilla completa y todo lo necesario para cocinar.",
+      feat_kids: "<b>Para niños</b>: zona de juego, juegos y libros, cuna, trona.",
+      feat_baby: "",
       feat_comfort: "<b>Confort</b>: ropa de cama y toallas incluidas, Wi-Fi gratis, almacenamiento y calefacción.",
       feat_appliances: "<b>Electrodomésticos</b>: lavadora, lavavajillas, horno, microondas, secador de pelo.",
       layout_panel_aria: "Distribución y camas",
@@ -2430,14 +2419,15 @@
       layout_up_aria: "Planta alta",
       layout_up_badge: "Nivel 2",
       layout_up_k: "Planta alta",
-      layout_up_li1: "<b>2 dormitorios</b>",
-      layout_up_li2: "<b>Pequeño salón TV</b> en la entreplanta",
-      layout_up_li3: "<b>Baño + WC</b>",
-      layout_sleep_aria: "Camas adicionales",
-      layout_sleep_badge: "Camas +",
-      layout_sleep_k: "Camas +",
-      layout_sleep_li1: "<b>2 camas individuales</b> en la entreplanta",
-      layout_sleep_li2: "<b>Sofá cama</b> en el pequeño salón de arriba",
+      layout_up_li1: "<b>2 dormitorios</b>, cada uno con una cómoda cama de 160 cm",
+      layout_up_li2: "<b>Pequeño salón TV</b> en la entreplanta con sofá cama de 2 plazas",
+      layout_up_li3: "<b>2 camas individuales</b> bajo el tejado",
+      layout_up_li4: "<b>Cuarto de baño + WC</b>",
+      layout_sleep_aria: "",
+      layout_sleep_badge: "",
+      layout_sleep_k: "",
+      layout_sleep_li1: "",
+      layout_sleep_li2: "",
       pricing_panel_aria: "Tarifas y disponibilidad",
       pricing_h3: "Tarifas y disponibilidad",
       pricing_low_title: "Temporada baja <span class='season-meta'>(cerrado de noviembre a finales de marzo)</span>",
@@ -2513,7 +2503,7 @@
       prev_photo: "Foto anterior",
       next_photo: "Foto siguiente",
       call_aria: "Llamar para reservar",
-      hero_intro: "Bienvenido/a a <b>La Petite Barre</b>, en Pouzauges, en el corazón de la Vendée. Una <b>casa rural en Pouzauges</b> cálida y moderna — perfecta para desconectar y disfrutar del <b>Puy du Fou</b> y de las mejores escapadas de la zona.",
+      hero_intro: "Bienvenido a <b>La Petite Barre</b>, en Pouzauges, en el corazón de la Vendée. Una casa rural cálida y moderna para descansar y disfrutar del <b>Puy du Fou</b> y de las mejores escapadas de la Vendée.",
       fam_chip_arrival: "<b>✔</b> Llegada fácil",
       fam_chip_kitchen: "<b>✔</b> Cocina equipada",
       fam_chip_kids: "<b>✔</b> Niños y bebés",
